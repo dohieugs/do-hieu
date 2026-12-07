@@ -29,7 +29,7 @@ do-hieu/
 
 - **Chế độ Sáng / Tối (Light/Dark Mode)** tự động lưu lựa chọn người dùng.
 - **Khung chân dung tương tác 5 góc nhìn** cùng **Thư viện hình ảnh đời thực** có bộ lọc chủ đề và phóng to Lightbox.
-- **3 Trụ cột nội dung:** Tư vấn Bảo hiểm Nhân thọ (*"Bán hàng như không bán hàng"*), Triết lý sống & Ứng dụng AI (Bento Grid), và Kênh YouTube chính thức **HIEU DO**.
+- **3 Trụ cột nội dung:** Tư vấn Bảo hiểm Nhân thọ (*"Tư vấn bằng sự thấu hiểu – Đồng hành bằng cả tấm lòng"*), Triết lý sống & Ứng dụng AI (Bento Grid), và Kênh YouTube chính thức **HIEU DO**.
 - **Góc sẻ chia & Trình đọc bài (Reader Modal):** 4 bài viết sâu sắc đọc mượt ngay trên trang.
 - **Danh thiếp số thông minh (Digital vCard):** Tải trực tiếp file `.vcf` lưu vào danh bạ điện thoại & sao chép nhanh link website.
 

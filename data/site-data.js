@@ -63,19 +63,19 @@ window.SITE_DATA = {
 
   articles: [
     {
-      id: "ban-hang-nhu-khong-ban-hang",
+      id: "tu-van-bang-su-thau-hieu",
       category: "Bảo hiểm tử tế",
       readTime: "4 phút đọc",
       date: "Góc nghề nghiệp",
-      title: "“Bán hàng như không bán hàng” — Khi tư vấn bảo hiểm bắt đầu từ sự lắng nghe",
-      excerpt: "Một hợp đồng bảo hiểm nhân thọ chỉ thật sự có giá trị khi nó xuất phát từ nhu cầu thật, khả năng tài chính thật và sự an tâm trọn vẹn của người tham gia.",
+      title: "“Tư vấn bằng sự thấu hiểu – Đồng hành bằng cả tấm lòng” — Khi bảo hiểm bắt đầu từ sự lắng nghe",
+      excerpt: "Một hợp đồng bảo hiểm nhân thọ chỉ thật sự trọn vẹn ý nghĩa khi xuất phát từ nhu cầu thật, khả năng tài chính thật và sự an tâm lâu dài của mỗi gia đình.",
       content: [
-        "Nhiều người vẫn còn e ngại khi nhắc đến hai chữ bảo hiểm nhân thọ, bởi đâu đó vẫn tồn tại cảm giác bị thuyết phục quá đà hay những điều khoản khó hiểu. Làm nghề tư vấn tại Tập đoàn Bảo Việt, tôi luôn tự nhắc mình một nguyên tắc giản dị: bán hàng như không bán hàng.",
-        "Điều đó có nghĩa là tôi không vội vàng giới thiệu sản phẩm trong cuộc trò chuyện đầu tiên. Thay vào đó, tôi dành thời gian lắng nghe câu chuyện của từng gia đình: thu nhập hiện tại ra sao, khoản dự phòng mong muốn là gì, đâu là nỗi lo lớn nhất cho sức khỏe cha mẹ và tương lai con cái.",
-        "Khi mọi điều khoản — từ quyền lợi, nghĩa vụ đóng phí cho đến các điểm loại trừ — đều được giải thích bằng ngôn ngữ đời thường, rõ ràng và minh bạch, khách hàng sẽ là người chủ động đưa ra quyết định phù hợp nhất. Có những gia đình sau khi trò chuyện xong, tôi lại khuyên nên chờ thêm một thời gian để ổn định tài chính trước rồi hãy tham gia.",
-        "Với tôi, chữ Tín quan trọng hơn bất kỳ hợp đồng nào. Một người tư vấn tử tế là người bạn đồng hành đường dài, có mặt ngay khi khách hàng cần hỗ trợ thủ tục hay giải quyết quyền lợi, chứ không chỉ xuất hiện ở ngày ký giấy."
+        "Nhiều người vẫn còn băn khoăn khi tìm hiểu về bảo hiểm nhân thọ, bởi đâu đó vẫn tồn tại cảm giác ngại sự vội vàng hay những thuật ngữ chuyên môn khó nắm bắt. Làm nghề tư vấn tại Tập đoàn Bảo Việt, tôi luôn giữ vững phương châm: Tư vấn bằng sự thấu hiểu – Đồng hành bằng cả tấm lòng.",
+        "Điều đó có nghĩa là tôi không vội vàng đưa ra gói giải pháp ngay trong cuộc trò chuyện đầu tiên. Thay vào đó, tôi dành thời gian lắng nghe câu chuyện riêng của từng gia đình: thu nhập hiện tại ra sao, khoản dự phòng mong muốn là gì, đâu là mối quan tâm lớn nhất cho sức khỏe cha mẹ và tương lai học vấn của con cái.",
+        "Khi mọi điều khoản — từ quyền lợi bảo vệ, nghĩa vụ đóng phí cho đến các điểm loại trừ — đều được giải thích bằng ngôn ngữ đời thường, rõ ràng và minh bạch, khách hàng sẽ là người chủ động lựa chọn phương án phù hợp nhất. Có những gia đình sau khi cùng phân tích, tôi chân thành khuyên nên ưu tiên ổn định dòng tiền sinh hoạt trước rồi mới tham gia ở thời điểm thật sự sẵn sàng.",
+        "Với tôi, chữ Tín quý giá hơn mọi con số. Một người tư vấn tử tế là người bạn đồng hành đường dài, luôn có mặt tận tâm mỗi khi gia đình khách hàng cần hỗ trợ thủ tục hay giải quyết quyền lợi bảo hiểm."
       ],
-      quote: "Tư vấn tử tế không phải là cố gắng bán bằng được một hợp đồng, mà là giúp một gia đình tìm thấy sự bình an thật sự."
+      quote: "Giá trị cao đẹp nhất của người tư vấn bảo hiểm là trao đi sự thấu hiểu để mỗi gia đình tìm thấy điểm tựa bình an thật sự."
     },
     {
       id: "than-khoe-tam-an-tri-sang",
